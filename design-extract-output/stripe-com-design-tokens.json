@@ -1,0 +1,41 @@
+{
+  "color": {
+    "neutral-0": {
+      "$value": "#000000",
+      "$type": "color"
+    },
+    "text-0": {
+      "$value": "#000000",
+      "$type": "color"
+    }
+  },
+  "fontFamily": {
+    "body": {
+      "$value": "monospace",
+      "$type": "fontFamily"
+    }
+  },
+  "fontSize": {
+    "13": {
+      "$value": "13px",
+      "$type": "dimension"
+    },
+    "16": {
+      "$value": "16px",
+      "$type": "dimension"
+    }
+  },
+  "spacing": {
+    "0": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "1": {
+      "$value": "13px",
+      "$type": "dimension"
+    }
+  },
+  "borderRadius": {},
+  "shadow": {},
+  "breakpoint": {}
+}
